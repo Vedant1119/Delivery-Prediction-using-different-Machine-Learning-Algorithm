@@ -141,3 +141,5 @@ try:
     print("Saved model -> incremental_logistic_sgd_model.joblib and scaler -> incremental_scaler.joblib")
 except Exception as e:
     print("Could not save model/scaler:", e)
+
+# Optional: save last test set for future evaluation
